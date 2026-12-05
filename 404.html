@@ -217,6 +217,24 @@ main {
   font-weight: 600;
 }
 
+.store .platforms {
+  margin: 0;
+}
+
+/* The two store badges: side by side, centred; stacked on narrow phones. */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 420px) {
+  .store-badges {
+    flex-direction: column;
+  }
+}
+
 /* Apple's badge rules: unmodified artwork, at least 40 px high on screen,
    clear space of a quarter of its height (here 48 px high -> 12 px) with
    nothing else inside it. */
@@ -231,10 +249,18 @@ main {
   width: auto;
 }
 
-.store .android-soon {
-  margin: 0;
-  font-weight: 400;
-  color: var(--muted);
+/* Google's badge (unmodified PNG) already includes its own transparent
+   clear space: the visible badge is 168 of the image's 250 px. At 71.43 px
+   the visible badge is 48 px high, the same as the App Store badge, and its
+   built-in margin (~12 px) matches the App Store badge's padding. */
+.play-badge {
+  display: inline-block;
+  line-height: 0;
+}
+
+.play-badge img {
+  height: 71.43px;
+  width: auto;
 }
 
 .organisers {
