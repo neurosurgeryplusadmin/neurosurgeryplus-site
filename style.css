@@ -223,6 +223,12 @@ main {
   }
 }
 
+/* /download/ on a phone: badges hidden while the store opens, shown after
+   1 second if it didn't (the page's inline script removes the class). */
+.redirecting .store {
+  visibility: hidden;
+}
+
 /* Apple's badge rules: unmodified artwork, at least 40 px high on screen,
    clear space of a quarter of its height (here 48 px high -> 12 px) with
    nothing else inside it. */
